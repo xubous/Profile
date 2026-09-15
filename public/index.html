@@ -8,15 +8,11 @@
 
   <!-- Open Graph -->
   <meta property="og:title"       content="Gabriel Carvalho — Back-End & Security">
-  <meta property="og:description" content="Desenvolvedor Back-End & Security Enthusiast. Estagiário na Prodabel · PBH.">
+  <meta property="og:description" content="Back-End Developer & Security Enthusiast. Estagiário na Prodabel · PBH.">
   <meta property="og:type"        content="website">
+  <meta name="theme-color"        content="#0a0a0a">
 
   <title>Gabriel Carvalho</title>
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=DM+Sans:wght@300;400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -26,20 +22,28 @@
 </head>
 <body>
 
-<!-- CURSOR -->
-<div id="cursor" aria-hidden="true"></div>
-
 <!-- =====================
      NAVIGATION
      ===================== -->
 <nav>
   <div class="nav">
-    <div class="logo">Xubous<span>^</span></div>
+    <a href="#inicio" class="login" aria-label="Xubous — Gabriel Carvalho">
+      <span class="login-tile" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+          <path d="M5.8 5.6 L18.3 18.4" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+          <path d="M18.4 6.2 L5.5 18.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="login-text">
+        <strong>xubous</strong>
+      </span>
+    </a>
+
     <div class="links">
-      <a href="#stack">Stack</a>
-      <a href="#trajetoria">Trajetória</a>
-      <a href="#projects">Projetos</a>
-      <a href="#contact">Contato</a>
+      <a href="#stack" aria-label="Stack"><i class="fa-solid fa-terminal" aria-hidden="true"></i></a>
+      <a href="#trajetoria" aria-label="Trajetória"><i class="fa-solid fa-route" aria-hidden="true"></i></a>
+      <a href="#projects" aria-label="Projetos"><i class="fa-solid fa-code" aria-hidden="true"></i></a>
+      <a href="#contact" aria-label="Contato"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
     </div>
   </div>
 </nav>
@@ -59,16 +63,16 @@
     </h1>
 
     <p>
-      Desenvolvedor focado em sistemas robustos, APIs, banco de dados e segurança da informação.
+      Gosto de construir a parte que ninguém vê: APIs, banco de dados, o que roda por baixo.
       Atualmente estagiando na Prodabel&nbsp;·&nbsp;PBH na área de segurança da informação.
     </p>
 
     <div class="tags">
       <div class="tag">Belo Horizonte</div>
       <div class="tag">Remoto</div>
-      <div class="tag">C++</div>
+      <div class="tag">C/C++</div>
       <div class="tag">Java</div>
-      <div class="tag">Python</div>
+      <div class="tag">Rust</div>
       <div class="tag">Security</div>
     </div>
   </div>
@@ -81,9 +85,8 @@
         <div class="profile-header-left">
           <div class="avatar">
             <img
-              src="https://media.giphy.com/media/3NtY188QaxDdC/giphy.gif"
-              alt="Gabriel Carvalho avatar"
-              onerror="this.onerror=null; this.parentElement.innerHTML='<span style=\'font-family:var(--display);font-size:26px;font-weight:700;color:#fff\'>GC</span>'"
+              src="me.jpg"
+              alt="Foto de Gabriel Carvalho"
             >
           </div>
           <div class="profile-info">
@@ -134,28 +137,25 @@
       <div class="stack-card">
         <div class="stack-card-icon blue"><i class="fa-solid fa-terminal" aria-hidden="true"></i></div>
         <h3>Linguagens</h3>
-        <p>CORE LANGUAGES</p>
+        <p>Onde uso cada uma no dia a dia.</p>
         <div class="skill-list">
           <div class="skill-item">
-            <span class="skill-name">C / C++</span>
-            <div class="skill-bar"><div class="skill-fill" data-w="0.88"></div></div>
-            <span class="skill-pct">88%</span>
-          </div>
-          <div class="skill-item">
             <span class="skill-name">Java</span>
-            <div class="skill-bar"><div class="skill-fill" data-w="0.82"></div></div>
-            <span class="skill-pct">82%</span>
+            <span class="skill-level">Confortável</span>
           </div>
           <div class="skill-item">
-            <span class="skill-name">Python</span>
-            <div class="skill-bar"><div class="skill-fill" data-w="0.80"></div></div>
-            <span class="skill-pct">80%</span>
+            <span class="skill-name">Rust</span>
+            <span class="skill-level">Estudando</span>
           </div>
           <div class="skill-item">
-            <span class="skill-name">JavaScript</span>
-            <div class="skill-bar"><div class="skill-fill" data-w="0.65"></div></div>
-            <span class="skill-pct">65%</span>
+            <span class="skill-name">TypeScript</span>
+            <span class="skill-level">Confortável</span>
           </div>
+          <div class="skill-item">
+            <span class="skill-name">Elixir</span>
+            <span class="skill-level">Estudando</span>
+          </div>
+          <p class="skill-note">C/C++ foi meu primeiro idioma real — é onde aprendi ponteiros, memória e estruturas de dados. Java domina os projetos Spring do portfólio. JavaScript/TypeScript cuidam do front e das automações da segurança. Elixir e Rust são as fronteiras que estou explorando agora.</p>
         </div>
       </div>
 
@@ -163,28 +163,25 @@
       <div class="stack-card">
         <div class="stack-card-icon orange"><i class="fa-solid fa-server" aria-hidden="true"></i></div>
         <h3>Back-End</h3>
-        <p>INFRAESTRUTURA &amp; DADOS</p>
+        <p>O que sustenta os projetos.</p>
         <div class="skill-list">
           <div class="skill-item">
             <span class="skill-name">REST API</span>
-            <div class="skill-bar"><div class="skill-fill orange" data-w="0.85"></div></div>
-            <span class="skill-pct">85%</span>
+            <span class="skill-level">Uso no dia a dia</span>
           </div>
           <div class="skill-item">
             <span class="skill-name">PostgreSQL</span>
-            <div class="skill-bar"><div class="skill-fill orange" data-w="0.78"></div></div>
-            <span class="skill-pct">78%</span>
+            <span class="skill-level">Confortável</span>
           </div>
           <div class="skill-item">
             <span class="skill-name">Linux</span>
-            <div class="skill-bar"><div class="skill-fill orange" data-w="0.75"></div></div>
-            <span class="skill-pct">75%</span>
+            <span class="skill-level">Confortável</span>
           </div>
           <div class="skill-item">
             <span class="skill-name">Git</span>
-            <div class="skill-bar"><div class="skill-fill orange" data-w="0.90"></div></div>
-            <span class="skill-pct">90%</span>
+            <span class="skill-level">Confortável</span>
           </div>
+          <p class="skill-note">Desenvolvo endpoints REST no dia a dia — no estágio e nos projetos pessoais. PostgreSQL em schema da Nump e FioVital. Linux e Git são onde vivo: terminal, SSH, repositórios.</p>
         </div>
       </div>
 
@@ -192,28 +189,25 @@
       <div class="stack-card">
         <div class="stack-card-icon green"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
         <h3>Segurança</h3>
-        <p>CYBERSECURITY &amp; REDES</p>
+        <p>Onde estou me aprofundando agora.</p>
         <div class="skill-list">
           <div class="skill-item">
             <span class="skill-name">Redes</span>
-            <div class="skill-bar"><div class="skill-fill green" data-w="0.65"></div></div>
-            <span class="skill-pct">65%</span>
+            <span class="skill-level">Estudando</span>
           </div>
           <div class="skill-item">
-            <span class="skill-name">Linux</span>
-            <div class="skill-bar"><div class="skill-fill green" data-w="0.70"></div></div>
-            <span class="skill-pct">70%</span>
-          </div>
-          <div class="skill-item">
-            <span class="skill-name">Firewall</span>
-            <div class="skill-bar"><div class="skill-fill green" data-w="0.55"></div></div>
-            <span class="skill-pct">55%</span>
+            <span class="skill-name">Criptografia</span>
+            <span class="skill-level">Estudando</span>
           </div>
           <div class="skill-item">
             <span class="skill-name">LGPD</span>
-            <div class="skill-bar"><div class="skill-fill green" data-w="0.60"></div></div>
-            <span class="skill-pct">60%</span>
+            <span class="skill-level">Uso no estágio</span>
           </div>
+          <div class="skill-item">
+            <span class="skill-name">Firewall</span>
+            <span class="skill-level">Suporte</span>
+          </div>
+          <p class="skill-note">Atuo na área de segurança da Prodabel hoje: política de acesso, proteção de dados e incidentes. Redes e criptografia são o que estudo em paralelo para evoluir.</p>
         </div>
       </div>
 
@@ -229,7 +223,7 @@
 
     <div class="top reveal">
       <div>
-        <h2>TRAJETÓRIA</h2>
+        <h2>Trajetória</h2>
       </div>
     </div>
 
@@ -237,28 +231,27 @@
       <div class="timeline reveal">
 
         <div class="titem active">
-          <div class="tdate">INÍCIO DE 2024</div>
+          <div class="tdate">Início de 2024</div>
           <div class="ttitle">Primeiros passos com Front-End</div>
-          <p class="tdesc">Comecei pela parte mais visual da web — HTML, CSS e JavaScript. Aprendi a construir layouts, trabalhar com responsividade e entender como um navegador processa páginas. Foi o ponto de partida que me fez querer ir mais fundo.</p>
+          <p class="tdesc">Comecei com HTML, CSS e JavaScript no navegador. Meu primeiro exercício foi clonar uma landing page e fazer ela virar coisa minha — pixels, media queries, flexbox. Ali entendi que dá para sair do template e construir a própria coisa.</p>
           <span class="ttag">HTML</span>
           <span class="ttag">CSS</span>
           <span class="ttag">JavaScript</span>
         </div>
 
         <div class="titem active">
-          <div class="tdate">MEADOS DE 2024</div>
+          <div class="tdate">Meados de 2024</div>
           <div class="ttitle">A virada: Back-End</div>
-          <p class="tdesc">O front me interessou por um tempo, mas quando comecei a entender o que acontecia do outro lado — no servidor — que realmente me apaixonei. APIs, banco de dados, fluxo de requisições. Mudei o foco e não parei mais.</p>
+          <p class="tdesc">O front me prendeu por um tempo, mas o que me fez virar a chave foi debugar a primeira API: uma requisição que voltava 500, e eu precisava descobrir por quê. Daí veio o servidor — Java, REST, Postgres — e não parei mais.</p>
           <span class="ttag hl">APIs REST</span>
           <span class="ttag hl">PostgreSQL</span>
           <span class="ttag hl">Java</span>
-          <span class="ttag hl">Python</span>
         </div>
 
         <div class="titem active">
-          <div class="tdate">FINAL DE 2024</div>
+          <div class="tdate">Final de 2024</div>
           <div class="ttitle">Segurança da Informação</div>
-          <p class="tdesc">Comecei a estudar segurança em paralelo ao back-end. Redes, criptografia, vulnerabilidades e proteção de dados. Quanto mais entendia como sistemas funcionam, mais queria saber como eles falham — e como protegê-los.</p>
+          <p class="tdesc">Comecei a estudar segurança em paralelo ao back-end: redes, criptografia, o que é um CVE e por que mitigação importa. O que me manteve foi a prática — montar ambiente controlado e tentar quebrar as próprias aplicações antes de alguém quebrar por mim.</p>
           <span class="ttag">Redes</span>
           <span class="ttag">Criptografia</span>
           <span class="ttag">LGPD</span>
@@ -266,9 +259,9 @@
         </div>
 
         <div class="titem current">
-          <div class="tdate">2025 – PRESENTE</div>
+          <div class="tdate">2025 – presente</div>
           <div class="ttitle">Estágio na Prodabel · PBH</div>
-          <p class="tdesc">Hoje trabalho na Prodabel, a empresa de tecnologia da Prefeitura de Belo Horizonte, atuando na área de segurança da informação. É onde estou colocando tudo em prática — em ambiente real, com responsabilidade real.</p>
+          <p class="tdesc">Hoje trabalho na Prodabel, a empresa de tecnologia da Prefeitura de Belo Horizonte, na área de segurança da informação. No dia a dia lido com política de acesso, proteção de dados e resposta a incidentes — aprendendo com dados reais de uma infraestrutura municipal.</p>
           <span class="ttag gl">Prodabel</span>
           <span class="ttag gl">PBH</span>
           <span class="ttag gl">Seg. da Informação</span>
@@ -299,7 +292,7 @@
           <span class="project-lang">Java · Spring Boot</span>
         </div>
         <h3>Nump</h3>
-        <p>Plataforma de compartilhamento de arquivos e encurtamento de links desenvolvida com Spring Boot. Facilita o envio de arquivos grandes com compactação automática em .zip e geração de links curtos para download.</p>
+        <p>Plataforma de compartilhamento de arquivos e encurtamento de links com Spring Boot. Enviei o primeiro upload, ele voltou com um link curto e um .zip compactado automaticamente — o fluxo inteiro passando por uma API REST com JPA em cima do Postgres.</p>
         <div class="project-tech">
           <span class="tech-tag">Java</span>
           <span class="tech-tag">Spring Boot</span>
@@ -323,7 +316,7 @@
           <span class="project-lang">Arduino · REST API</span>
         </div>
         <h3>FioVital</h3>
-        <p>Sistema integrado com Arduino para monitoramento cardíaco em tempo real. Conta com API REST para coleta e histórico de dados, interface web para visualização de batimentos e armazenamento em banco de dados.</p>
+        <p>Sistema de monitoramento cardíaco: um Arduino captura os batimentos, a API REST registra e a página mostra o histórico. O problema mais chato foi a latência entre leitura do sensor e o gráfico — mexi no intervalo de amostragem e na forma de agrupar os pontos até fechar.</p>
         <div class="project-tech">
           <span class="tech-tag">Arduino</span>
           <span class="tech-tag">REST API</span>
@@ -346,7 +339,7 @@
           <span class="project-lang">Security · Web</span>
         </div>
         <h3>NetGuard</h3>
-        <p>Plataforma educacional sobre segurança digital e conscientização contra ataques cibernéticos. Aborda temas como phishing, engenharia social, boas práticas de senhas e proteção de dados pessoais.</p>
+        <p>Projeto de faculdade: um site de conscientização sobre ataques cibernéticos — phishing, engenharia social, senhas fracas. Escrevi o conteúdo guiado por casos reais de vazamento e montei a página tentando evitar o "eu sabia disso" na leitura.</p>
         <div class="project-tech">
           <span class="tech-tag">Cybersecurity</span>
           <span class="tech-tag">HTML/CSS</span>
@@ -369,7 +362,7 @@
           <span class="project-lang">C · Utility Library</span>
         </div>
         <h3>Lib</h3>
-        <p>Biblioteca utilitária escrita em C para simplificar tarefas comuns de desenvolvimento. Reúne estruturas de dados genéricas, manipulação de strings, leitura de CSV e ferramentas com foco em performance e controle explícito de memória.</p>
+        <p>Biblioteca em C com estruturas de dados genéricas, string helpers e leitor de CSV, com controle explícito de memória — cada <code>malloc</code> tem o par. Foi onde aprendi na prática o custo de uma escolha de algoritmo e o que é vazamento de memória.</p>
         <div class="project-tech">
           <span class="tech-tag">C</span>
           <span class="tech-tag">Data Structures</span>
@@ -389,7 +382,7 @@
           <span class="project-lang">Python · CLI</span>
         </div>
         <h3>Git Automation Script</h3>
-        <p>Ferramenta Python para automatizar fluxos Git — commits, push, pull — com suporte a múltiplos repositórios simultaneamente. Reduz repetição em pipelines de desenvolvimento e ambientes com muitos repositórios.</p>
+        <p>Escrito num dia em que eu tinha que dar commit em 6 repositórios com a mesma mensagem. Faz commit, push e pull em vários repositórios de uma vez via CLI — e elimina a repetição que eu já estava cansado de fazer na mão.</p>
         <div class="project-tech">
           <span class="tech-tag">Python</span>
           <span class="tech-tag">CLI</span>
@@ -409,7 +402,7 @@
           <span class="project-lang">Java · PostgreSQL</span>
         </div>
         <h3>Java PostgreSQL CRUD</h3>
-        <p>Aplicação Java com operações CRUD completas integradas ao PostgreSQL. Inclui padrão DAO, gerenciamento de conexão, tratamento de exceções e servidor web leve com JavaSpark para expor endpoints REST.</p>
+        <p>Aplicação CRUD em Java ligada no PostgreSQL com padrão DAO e endpoints REST via JavaSpark. A parte que mais me ensinou foi o manuseio de conexão e exception — é onde a maioria dos projetos engasga.</p>
         <div class="project-tech">
           <span class="tech-tag">Java</span>
           <span class="tech-tag">PostgreSQL</span>
@@ -435,20 +428,20 @@
 
     <div class="top reveal">
       <div>
-        <h2>CONTATO</h2>
+        <h2>Contato</h2>
       </div>
     </div>
 
     <div class="contact reveal">
 
       <div class="info">
-        <p style="color:#c0ccd9; line-height:1.9;">Aberto para oportunidades de estágio, júnior e projetos freelance.</p>
+        <p style="color:var(--sub); line-height:1.9;">Aberto para oportunidades de estágio, júnior e projetos freelance.</p>
         <div class="tags" style="margin-top:28px;">
           <div class="tag">Belo Horizonte</div>
           <div class="tag">Remoto</div>
           <div class="tag">Disponível</div>
         </div>
-        <div style="margin-top:32px; color:#a0b0c4; line-height:2.2; font-family:var(--mono); font-size:13px;">
+        <div style="margin-top:32px; color:var(--muted); line-height:2.2; font-family:var(--sans); font-size:14px;">
           GitHub: github.com/xubous
         </div>
       </div>
@@ -471,7 +464,7 @@
      ===================== -->
 <footer class="reveal">
   <div class="wrap">
-    <p>© 2026 Gabriel Carvalho • Desenvolvido com foco em performance.</p>
+    <p>© 2026 Gabriel Carvalho · Feito à mão com HTML, CSS e JavaScript puro — sem template.</p>
   </div>
 </footer>
 

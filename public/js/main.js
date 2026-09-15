@@ -1,33 +1,4 @@
 /* ===========================
-   CURSOR
-   =========================== */
-(function initCursor() {
-  const cursor = document.getElementById('cursor');
-  if (!cursor) return;
-
-  let cx = 0, cy = 0, raf = null;
-
-  document.addEventListener('mousemove', e => {
-    cx = e.clientX;
-    cy = e.clientY;
-    if (!raf) {
-      raf = requestAnimationFrame(() => {
-        cursor.style.transform = `translate(calc(${cx}px - 50%), calc(${cy}px - 50%))`;
-        raf = null;
-      });
-    }
-  }, { passive: true });
-
-  const hoverIn  = () => { cursor.style.width = '22px'; cursor.style.height = '22px'; cursor.style.background = '#ffffff'; };
-  const hoverOut = () => { cursor.style.width = '10px'; cursor.style.height = '10px'; cursor.style.background = '#4a8fe8'; };
-
-  document.querySelectorAll('a, button').forEach(el => {
-    el.addEventListener('mouseenter', hoverIn,  { passive: true });
-    el.addEventListener('mouseleave', hoverOut, { passive: true });
-  });
-})();
-
-/* ===========================
    TYPEWRITER
    =========================== */
 (function initTypewriter() {
@@ -68,21 +39,11 @@
 })();
 
 /* ===========================
-   SKILL BARS
-   =========================== */
-function animateBars() {
-  document.querySelectorAll('.skill-fill').forEach(bar => {
-    bar.style.transform = `scaleX(${bar.dataset.w})`;
-  });
-}
-
-/* ===========================
    INTERSECTION OBSERVER — REVEAL
    =========================== */
 (function initReveal() {
   const revealEls = document.querySelectorAll('.reveal');
   const groupEls  = document.querySelectorAll('.reveal-group');
-  let barsAnimated = false;
 
   const isAbove = el => el.getBoundingClientRect().bottom < window.innerHeight * 0.1;
 
@@ -93,12 +54,6 @@ function animateBars() {
       if (entry.isIntersecting) {
         el.classList.add('show');
         el.classList.remove('hide');
-
-        // Animate skill bars once when #stack enters view
-        if (!barsAnimated && el.closest('#stack')) {
-          barsAnimated = true;
-          setTimeout(animateBars, 200);
-        }
       } else {
         if (isAbove(el)) {
           el.classList.add('hide');
